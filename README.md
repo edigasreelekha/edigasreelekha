@@ -4,7 +4,7 @@
 
 # Hi there, I'm Ediga Sreelekha 👋
 ## Welcome to my GitHub!
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edigasreelekha357) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:srilekhagowd8@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-%23100000.svg?logo=firefox&logoColor=white)](https://srilekhagowd8.wixsite.com/portfformeolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edigasreelekha) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:srilekhagowd8@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-%23100000.svg?logo=firefox&logoColor=white)](https://srilekhagowd8.wixsite.com/portfformeolio)
 [![HackerRank](https://img.shields.io/badge/HackerRank-%232D2D2D.svg?logo=hackerrank&logoColor=green)](https://www.hackerrank.com/profile/srilekhagowd8)
  
 
